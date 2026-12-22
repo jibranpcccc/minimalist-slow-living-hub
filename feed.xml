@@ -4,10 +4,17 @@
     <title>Minimalism &amp; Zero-Waste Lifestyle Hub</title>
     <link>https://minimalist-slow-living-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 06:52:47 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:02:17 GMT</lastBuildDate>
     <atom:link href="https://minimalist-slow-living-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                                                        <item>
+      <title>📅 Today's Fresh Pick: TypeScript Community Discord (Discord)</title>
+      <link>https://discord.gg/typescript</link>
+      <guid isPermaLink="false">https://minimalist-slow-living-hub.netlify.app/#minimalism-zero-waste-lifestyle-hub-discord-21-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 06:02:17 GMT</pubDate>
+      <description>Newly verified community added to Minimalism &amp; Zero-Waste Lifestyle Hub: Active community for advanced TypeScript types, generics, compiler plugins, and framework integrations.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/typescript Architecture (Reddit)</title>
       <link>https://www.reddit.com/r/typescript/</link>
       <guid isPermaLink="false">https://minimalist-slow-living-hub.netlify.app/#minimalism-zero-waste-lifestyle-hub-reddit-20-2026-12-21</guid>
@@ -173,13 +180,6 @@
       <link>https://discord.gg/linux</link>
       <guid isPermaLink="false">https://minimalist-slow-living-hub.netlify.app/#minimalist-slow-living-hub-discord-20261023-1-2026-11-13</guid>
       <pubDate>Fri, 13 Nov 2026 06:25:02 GMT</pubDate>
-      <description>Newly verified community added to Minimalism &amp; Zero-Waste Lifestyle Hub: Real-time support server for Linux server administration, bash scripting, systemd configurations, and package management.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Linux Users Community Discord (Discord)</title>
-      <link>https://discord.gg/linux</link>
-      <guid isPermaLink="false">https://minimalist-slow-living-hub.netlify.app/#minimalist-slow-living-hub-discord-20261023-1-2026-11-11</guid>
-      <pubDate>Wed, 11 Nov 2026 06:02:08 GMT</pubDate>
       <description>Newly verified community added to Minimalism &amp; Zero-Waste Lifestyle Hub: Real-time support server for Linux server administration, bash scripting, systemd configurations, and package management.</description>
     </item>
   </channel>
